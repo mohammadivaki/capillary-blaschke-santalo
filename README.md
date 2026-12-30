@@ -33,8 +33,7 @@ Lean 4 (`v4.37.0`) formalization of *On the conjectured capillary Blaschke–San
 
 ## Formalization Notes
 
-1. **The gauge of $C$, p. 5.** For $x\ne 0$, the condition $x/\lambda\in C$ should read $x/\lambda\in\partial C$ for [uniqueness](CapillaryBS/Cylindrical.lean) of $\lambda>0$. The next display uses the boundary equation.
-2. **Example 1, p. 12.** Take $\lambda\ge 1$. For $0<\lambda<1$, the [top ball](CapillaryBS/ExampleOnePieces.lean) extends below the boundary hyperplane since $\lambda^{n-1}-\lambda^{-1}<0$. This restriction does not affect the limit as $\lambda\to\infty$.
+**The gauge of $C$, p. 5.** For $x\ne 0$, the condition $x/\lambda\in C$ should read $x/\lambda\in\partial C$ for [uniqueness](CapillaryBS/Cylindrical.lean) of $\lambda>0$. The next display uses the boundary equation.
 
 ## Build and Verification
 
