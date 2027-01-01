@@ -37,7 +37,7 @@ Lean 4 (`v4.37.0`) formalization of *On the conjectured capillary Blaschke–San
 
 ### The gauge of $C$, p. 5
 
-For $x\ne 0$, the condition $x/\lambda\in C$ should read $x/\lambda\in\partial C$ for [uniqueness](CapillaryBS/Cylindrical.lean) of $\lambda>0$. The next display uses the boundary equation.
+For $x\neq 0$, the condition $x/\lambda\in C$ should read $x/\lambda\in\partial C$ for [uniqueness](CapillaryBS/Cylindrical.lean) of $\lambda\gt 0$. The next display uses the boundary equation.
 
 ## Build and Verification
 
